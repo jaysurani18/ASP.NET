@@ -46,7 +46,7 @@
         <a href="#">View All</a>
     </div>
 
-    <!-- Content -->
+    
     <div class="content">
         <div class="form-box">
             <h3>UPDATE LOAN APPLICATION</h3>
