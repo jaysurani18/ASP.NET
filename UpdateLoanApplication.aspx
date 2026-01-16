@@ -1,17 +1,6 @@
 ﻿<%@ Page Language="C#" AutoEventWireup="true" CodeFile="UpdateLoanApplication.aspx.cs" Inherits="UpdateLoanApplication" %>
 
 <!DOCTYPE html>
-
-<html xmlns="http://www.w3.org/1999/xhtml">
-<head runat="server">
-    <title></title>
-</head>
-<body>
-    <form id="form1" runat="server">
-        <div>
-        </div><%@ Page Language="C#" AutoEventWireup="true" %>
-
-<!DOCTYPE html>
 <html>
 <head runat="server">
     <title>HDFC Loans - Next Step to Dream</title>
@@ -33,7 +22,7 @@
     <div class="top-bar">
         Logged In: <asp:Label ID="lblUser" runat="server" Text="UserEmail"></asp:Label>
         <span style="float:right">
-            <asp:Button ID="btnLogout" runat="server" Text="Logout" />
+            <asp:Button ID="btnLogout" runat="server" Text="Logout" CausesValidation="False" />
         </span>
     </div>
 

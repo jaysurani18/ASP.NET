@@ -11,4 +11,14 @@ public partial class MasterPageLoans : System.Web.UI.MasterPage
     {
 
     }
+
+    protected void txtName_TextChanged(object sender, EventArgs e)
+    {
+
+    }
+
+    protected void btnLogout_Click(object sender, EventArgs e)
+    {
+
+    }
 }
